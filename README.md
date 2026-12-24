@@ -4,6 +4,12 @@ This is a simple 2D arcade game I built using Python and Pygame during my python
 
 The goal of the game is to fly a paper plane, collect stars to increase your score, and dodge incoming birds. As your score increases, the birds spawn faster, making the game more challenging.
 
+## Gameplay
+
+
+https://github.com/user-attachments/assets/ed3b24b3-dcc4-49f4-9177-0308bb82b2a8
+
+
 ## How to Play
 - **Arrow Keys:** Move the plane Up, Down, Left, and Right.
 - **Stars:** Collect them to get +5 points.
