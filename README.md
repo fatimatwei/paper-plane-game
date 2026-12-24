@@ -6,8 +6,8 @@ The goal of the game is to fly a paper plane, collect stars to increase your sco
 
 ## Gameplay
 
+https://github.com/user-attachments/assets/d44f7955-4b3b-41d7-b471-bba58f31eeb7
 
-https://github.com/user-attachments/assets/ed3b24b3-dcc4-49f4-9177-0308bb82b2a8
 
 
 ## How to Play
