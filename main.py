@@ -1,8 +1,10 @@
+import os
 import pygame
 from sys import exit
 from player import Plane
 from obstacle import Bird
 from reward import Star
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
 
 pygame.init()
