@@ -17,7 +17,7 @@ https://github.com/user-attachments/assets/d44f7955-4b3b-41d7-b471-bba58f31eeb7
 - **Game Over:** Press `R` to restart or `ESC` to quit.
 
 ##  How to Run
-Make sure you have Python and Pygame installed on your computer, then run:
+Make sure you have Python installed on your computer, then run:
 
 ```bash
 pip install pygame
